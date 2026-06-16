@@ -1,0 +1,9 @@
+Applicant Loan Risk Report
+===========================
+Age: 25
+Income: 60000
+Loan Amount: 12000
+Credit Score: 720
+Approval Probability: 67.0%
+Risk Category: Medium Risk
+Final Decision: MANUAL REVIEW
